@@ -1,18 +1,10 @@
 This probably cannot cover everything, but I'll try to give you a "head-start" by clearing up some basics.
 
-## Version
-
-I suggest you to use the "new" Protobuf-plugin as discussed in [#8](https://github.com/jaspervdm/pogoprotos-php/issues/8) , it seems to be a lot cleaner, without having the fiddle in the vendors code to fix some bugs. I have it required like this in my *composer.json* until it is officially merged and tagged:
-
-`"jaspervdm/pogoprotos-php": "dev-test-protobuf#c9ac6ddee52217e75b142fae355250c5edba62e7",`
-
-These usage instructions will be about the "new" version, the differences are very small, though.
-
 ## Auth 1
 
 Login (Google or Ptc) is not part of this repository. You have to authenticate at certain endpoints using "plain" HTTP-requests.
 
-Example with Ptc (`client` is a Guzzle-Client, validation removed to make it shorter):
+Example with Ptc (`client` is a Guzzle-Client, validations removed to make it shorter):
 ``` php
     const PTC_LOGIN_URL = 'https://sso.pokemon.com/sso/login?service=https%3A%2F%2Fsso.pokemon.com%2Fsso%2Foauth2.0%2FcallbackAuthorize';
     const PTC_OAUTH_URL = 'https://sso.pokemon.com/sso/oauth2.0/accessToken';
